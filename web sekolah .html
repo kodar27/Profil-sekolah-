@@ -1,0 +1,104 @@
+<meta name='viewport' content='width=device-width, initial-scale=1'/><html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profil Sekolah</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="font-sans bg-gray-50 text-gray-800">
+
+    <!-- Navbar -->
+    <header class="bg-blue-700 text-white">
+        <div class="container mx-auto flex justify-between items-center py-4 px-6">
+            <h1 class="text-2xl font-bold">SMA Negeri 1 Maju</h1>
+            <nav>
+                <ul class="flex space-x-6">
+                    <li><a href="#home" class="hover:text-yellow-300">Beranda</a></li>
+                    <li><a href="#about" class="hover:text-yellow-300">Tentang</a></li>
+                    <li><a href="#fasilitas" class="hover:text-yellow-300">Fasilitas</a></li>
+                    <li><a href="#kontak" class="hover:text-yellow-300">Kontak</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="bg-blue-100 py-16">
+        <div class="container mx-auto flex flex-col md:flex-row items-center px-6">
+            <div class="md:w-1/2 mb-8 md:mb-0">
+                <h2 class="text-4xl font-bold mb-4 text-blue-800">Mencetak Generasi Emas</h2>
+                <p class="text-lg mb-6">SMA Negeri 1 Maju berkomitmen mencetak siswa berprestasi, berakhlak, dan siap menghadapi masa depan.</p>
+                <a href="#about" class="bg-blue-700 text-white px-6 py-3 rounded-lg shadow hover:bg-blue-800">Pelajari Lebih Lanjut</a>
+            </div>
+            <div class="md:w-1/2">
+                <img src="https://source.unsplash.com/600x400/?school,education" alt="Sekolah" class="rounded-lg shadow-lg">
+            </div>
+        </div>
+    </section>
+
+    <!-- Tentang Sekolah -->
+    <section id="about" class="py-16 bg-white">
+        <div class="container mx-auto px-6">
+            <h3 class="text-3xl font-bold text-center mb-8 text-blue-800">Tentang Kami</h3>
+            <p class="text-center max-w-2xl mx-auto text-lg">
+                Berdiri sejak 1980, SMA Negeri 1 Maju telah menjadi rumah bagi ribuan siswa untuk berkembang dalam bidang akademik, seni, dan olahraga. 
+                Dengan tenaga pengajar profesional dan fasilitas lengkap, kami berkomitmen memberikan pendidikan terbaik.
+            </p>
+        </div>
+    </section>
+
+    <!-- Fasilitas -->
+    <section id="fasilitas" class="py-16 bg-blue-50">
+        <div class="container mx-auto px-6">
+            <h3 class="text-3xl font-bold text-center mb-12 text-blue-800">Fasilitas Sekolah</h3>
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="bg-white rounded-lg shadow p-6 text-center">
+                    <img src="https://source.unsplash.com/100x100/?library" alt="Perpustakaan" class="mx-auto mb-4 rounded-full">
+                    <h4 class="text-xl font-semibold mb-2">Perpustakaan</h4>
+                    <p>Ruang baca nyaman dengan koleksi buku lengkap.</p>
+                </div>
+                <div class="bg-white rounded-lg shadow p-6 text-center">
+                    <img src="https://source.unsplash.com/100x100/?laboratory" alt="Laboratorium" class="mx-auto mb-4 rounded-full">
+                    <h4 class="text-xl font-semibold mb-2">Laboratorium</h4>
+                    <p>Lab sains modern untuk mendukung pembelajaran.</p>
+                </div>
+                <div class="bg-white rounded-lg shadow p-6 text-center">
+                    <img src="https://source.unsplash.com/100x100/?sports" alt="Lapangan" class="mx-auto mb-4 rounded-full">
+                    <h4 class="text-xl font-semibold mb-2">Lapangan Olahraga</h4>
+                    <p>Area olahraga multifungsi untuk berbagai kegiatan.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Kontak -->
+    <section id="kontak" class="py-16 bg-white">
+        <div class="container mx-auto px-6">
+            <h3 class="text-3xl font-bold text-center mb-8 text-blue-800">Kontak Kami</h3>
+            <div class="max-w-xl mx-auto">
+                <form class="bg-blue-50 p-6 rounded-lg shadow">
+                    <div class="mb-4">
+                        <label class="block mb-2 font-medium">Nama</label>
+                        <input type="text" class="w-full px-4 py-2 border rounded-lg" placeholder="Nama Anda">
+                    </div>
+                    <div class="mb-4">
+                        <label class="block mb-2 font-medium">Email</label>
+                        <input type="email" class="w-full px-4 py-2 border rounded-lg" placeholder="Email Anda">
+                    </div>
+                    <div class="mb-4">
+                        <label class="block mb-2 font-medium">Pesan</label>
+                        <textarea class="w-full px-4 py-2 border rounded-lg" rows="4" placeholder="Tulis pesan Anda..."></textarea>
+                    </div>
+                    <button type="submit" class="bg-blue-700 text-white px-6 py-2 rounded-lg hover:bg-blue-800">Kirim</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-blue-700 text-white text-center py-4">
+        <p>&copy; 2025 SMA Negeri 1 Maju. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>
